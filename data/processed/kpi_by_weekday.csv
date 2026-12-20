@@ -1,0 +1,8 @@
+weekday,orders,eligible_delivered,on_time_pct,cancel_pct,delivery_days,delay_days,late_only_delay_days,processing_days,rating,small_sample
+Monday,16196.0,15701.0,92.56,0.71,12.0,-11.3,10.41,2.73,4.1,False
+Tuesday,15963.0,15502.0,92.95,0.7,12.08,-11.69,10.1,2.85,4.1,False
+Friday,14122.0,13684.0,92.98,0.51,13.57,-11.67,10.7,4.23,4.03,False
+Saturday,10887.0,10555.0,93.41,0.57,13.36,-12.5,11.57,3.88,4.07,False
+Wednesday,15552.0,15074.0,93.43,0.62,12.44,-11.9,11.44,3.0,4.11,False
+Thursday,14761.0,14322.0,93.7,0.68,12.74,-12.0,10.16,3.38,4.09,False
+Sunday,11960.0,11632.0,93.78,0.57,11.96,-12.39,10.18,2.85,4.1,False
