@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 import pandas as pd
 
-MIN_N = 30  # segments with fewer eligible delivered orders are flagged
+MIN_N = 30  
 
 
 def read(raw, name):
@@ -24,13 +24,13 @@ def build_orders(raw):
     ok = (o.order_status.eq("delivered") & o.order_delivered_customer_date.notna()
           & o.order_estimated_delivery_date.notna())
     o["eligible"] = ok
-    # promised date has no time of day, so compare calendar dates
+   
     o["delay_days"] = (o.order_delivered_customer_date.dt.normalize()
                        - o.order_estimated_delivery_date.dt.normalize()).dt.days.where(ok)
     o["on_time"] = (o.delay_days <= 0).astype(float).where(ok)
     o["delivery_days"] = days(o.order_delivered_customer_date, o.order_purchase_timestamp).where(ok)
     proc = days(o.order_delivered_carrier_date, o.order_purchase_timestamp)
-    o["processing_days"] = proc.where(proc >= 0)  # negative = bad timestamps
+    o["processing_days"] = proc.where(proc >= 0)  
     o["canceled"] = o.order_status.eq("canceled")
     r = read(raw, "olist_order_reviews_dataset")
     r["review_answer_timestamp"] = pd.to_datetime(r.review_answer_timestamp)
