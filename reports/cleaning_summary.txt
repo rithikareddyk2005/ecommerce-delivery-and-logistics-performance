@@ -1,0 +1,21 @@
+ECOMMERCE DATA CLEANING SUMMARY
+========================================
+
+Original orders: 99441
+Duplicate order IDs removed: 0
+Final cleaned orders: 99441
+Unmatched customer records: 0
+
+Invalid date values:
+order_purchase_timestamp: 0
+order_approved_at: 0
+order_delivered_carrier_date: 0
+order_delivered_customer_date: 0
+order_estimated_delivery_date: 0
+
+Timestamp sequence anomalies:
+Purchase after approval: 0
+Approval after carrier handover: 1359
+Carrier handover after delivery: 23
+
+Missing timestamps were preserved. Timestamp anomalies were flagged, not deleted.

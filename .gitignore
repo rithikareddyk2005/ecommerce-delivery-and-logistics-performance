@@ -1,0 +1,9 @@
+# Ignore original raw datasets
+data/raw/*.csv
+
+# Ignore generated cleaned dataset
+data/processed/cleaned_orders.csv
+
+# Ignore Python cache files
+__pycache__/
+*.pyc

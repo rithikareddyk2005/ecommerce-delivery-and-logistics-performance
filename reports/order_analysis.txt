@@ -1,0 +1,69 @@
+============================================================
+ORDER DATA ANALYSIS
+============================================================
+
+1. Total Orders:
+99441
+
+2. Order Status Distribution:
+order_status
+delivered      96478
+shipped         1107
+canceled         625
+unavailable      609
+invoiced         314
+processing       301
+created            5
+approved           2
+Name: count, dtype: int64
+
+3. Missing Dates by Order Status:
+
+Column: order_approved_at
+order_status
+approved         0
+canceled       141
+created          5
+delivered       14
+invoiced         0
+processing       0
+shipped          0
+unavailable      0
+Name: order_approved_at, dtype: int64
+
+Column: order_delivered_carrier_date
+order_status
+approved         2
+canceled       550
+created          5
+delivered        2
+invoiced       314
+processing     301
+shipped          0
+unavailable    609
+Name: order_delivered_carrier_date, dtype: int64
+
+Column: order_delivered_customer_date
+order_status
+approved          2
+canceled        619
+created           5
+delivered         8
+invoiced        314
+processing      301
+shipped        1107
+unavailable     609
+Name: order_delivered_customer_date, dtype: int64
+
+4. Invalid Date Values:
+order_approved_at : 0
+order_delivered_carrier_date : 0
+order_delivered_customer_date : 0
+
+5. Duplicate Order IDs:
+0
+
+6. Unique Order IDs:
+99441
+
+ORDER ANALYSIS COMPLETED!
